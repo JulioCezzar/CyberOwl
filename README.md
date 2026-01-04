@@ -52,7 +52,7 @@ Desenvolvimento colaborativo
 
 Clone este repositório:
 
-git clone https://github.com/seu-usuario/nome-do-repositorio.git
+git clone https://github.com/JulioCezzar/CyberOwl.git
 
 
 Abra o arquivo index.html no navegador
